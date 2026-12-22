@@ -1,0 +1,6 @@
+{
+  "final_checkpoint": "R2_title_body_OCR/DL-B2",
+  "validation_macro_f1": 0.9687842631409223,
+  "aturan": "macro-F1 validasi tertinggi di antara dua checkpoint R2 (DL-B2); DL-B1 dan DL-B3 hanya pembanding",
+  "test_used_for_selection": false
+}
